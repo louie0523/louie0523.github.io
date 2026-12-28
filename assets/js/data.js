@@ -1,7 +1,7 @@
 /* =========================================================
    사이트 데이터 — 관리자 페이지(admin/)에서 편집하거나 직접 수정하세요.
    이미지 경로는 사이트 루트(index.html 위치) 기준입니다.
-   마지막 저장: 2026. 12. 28. 오전 10:13:29
+   마지막 저장: 2026. 12. 28. 오전 10:17:01
    ========================================================= */
 window.SITE = {
 
@@ -77,6 +77,7 @@ window.SITE = {
 
   /* 프로젝트 — status: dev | paused | done / dim: 2D 3D Web UGC */
   projects: [
+    {"id":"BoardGameSRPG","no":21,"status":"dev","dim":"3D","year":2026,"title":"보드게임 SRPG(임시)","desc":"유명한 보드 게임 속 캐릭터들을 조작하는 로그라이크 SRPG 입니다!\n각자 고유한 전투 방식을 가진 캐릭터들을 조작하여서 최대한 많은 ACT를 넘겨보세요!","tags":["Unity","3D","SRPG","BoardGame","GameJam"],"dev":"#","link":"#https://bellocity.itch.io/just-board-game-srpg","period":"2026.12.18 ~ 2026.12.27","main":true,"sub":"보드 게임 SRPG","long":"플레이어는 D2 폰, 요트 남작, 무법자, 도미노스 경 캐릭터의 특징을 살려 적들을 격파해야 합니다.\n각 캐릭터는 체스, 야추, 뱅, 도미노에서 영감을 받았으며, 서로의 능력을 연계할수록 더 좋은 결과를 낼 수 있습니다.","points":["평소에 하던 보드 게임들을 SRPG 방식으로 해석한 로그라이트 게임!"],"img":"Image/project21.png","fdColor":"yellow"},
     {"id":"please take this survey","no":20,"status":"done","dim":"3D","year":2026,"title":"Please take this survey","desc":"당신은 1번부터 99번까지의 방 중 하나에서 깨어납니다.\n\n눈앞의 컴퓨터에는 설문조사가 띄워져 있고, 복도 어딘가에는 무언가가 돌아다니고 있습니다.\n\n그것이 당신의 방을 찾아내기 전에, 설문조사를 끝까지 완료하세요.","tags":["Unity","3D","Horror","URP"],"dev":"#","link":"https://bellocity.itch.io/please-take-this-survey","period":"2026.12.7 ~ 2026.12.13","sub":"설문조사형 공포게임","long":"🎧 소리가 가장 중요한 게임입니다. 헤드폰이나 이어폰으로 플레이해 주세요.\n\n⏱ 플레이 시간: 약 10분\n\n[ 조작법 ]\n\n· 마우스 클릭: 화면 속 물체를 보거나, 모니터의 설문에 응답\n\n· S / Space: 뒤돌기\n\n· 우클릭 / ESC: 시점 나가기\n\n· 시작 컷신: Space 또는 클릭으로 다음, ESC로 건너뛰기\n\n게임 플레이 전 혹은 게임 플레이 중 어렵다면, 게임 페이지 하단의 로직 설명을 참고하세요!","img":"Image/project20.png","main":true},
     {"id":"random-br","no":19,"status":"dev","main":true,"dim":"3D","year":2026,"period":"2026 ~ 주력 개발 중","title":"랜덤 초능력자 배틀로얄","sub":"1인칭 카툰 배틀로얄 · 멀티플레이 · 가제","img":"Image/project-br.png","desc":"죽을 때마다 초능력이 무작위로 바뀌는 1인칭 카툰 배틀로얄입니다.","long":"죽을 때마다 초능력이 무작위로 바뀌는 1인칭 카툰 배틀로얄입니다. '영혼'이 상점 재화이면서 동시에 승리 조건이라, 써서 강해질지 모아서 이길지 계속 고민하게 만드는 것이 핵심입니다. 기획부터 네트워크까지 혼자 개발하고 있습니다.","points":["재화이자 승리 조건인 *소울\"을 모아야 합니다!","사망 시 강력하고 조커적인 초능력이 무작위로 배정됩니다!","8~12인의 난장판 배틀로얄!"],"tags":["Unity 6","URP","Photon Fusion 2","Multiplayer","FPS"],"dev":"devlogs.html?project=%EB%9E%9C%EB%8D%A4%20%EC%B4%88%EB%8A%A5%EB%A0%A5%EC%9E%90%20%EB%B0%B0%ED%8B%80%EB%A1%9C%EC%96%84","devLabel":"개발 일지","link":"#","pendingLabel":"공개 예정","logKey":"랜덤 초능력자 배틀로얄","fdColor":"blue"},
     {"id":"Project_P","no":18,"status":"paused","dim":"2D","year":2026,"title":"Project P","desc":"실시간 턴제 게임과 ai 기반 스킬 생성 게임","tags":["Unity","2D","Unity 6","AI","Turn","Action"],"dev":"#","link":"#","period":"2026.07.13 ~ 2026.08.07","sub":"실시간 턴제와 ai 기반 스킬 생성","pendingLabel":"비공개","logKey":"프로젝트 P","fdColor":"grey"},
